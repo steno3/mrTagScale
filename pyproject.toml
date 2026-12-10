@@ -1,0 +1,19 @@
+[project]
+name = "mrTagScale"
+version = "0.1.0"
+description = "Meshroom plugin for metric scaling from fiducial tags."
+readme = "README.md"
+requires-python = ">=3.10,<3.12"
+license = {text = "MPL-2.0"}
+authors = [{name = "Nino Rottier"}]
+dependencies = [
+    "numpy<2",
+    "psutil",
+]
+
+[tool.uv]
+package = false
+
+[tool.meshroom]
+publisher = "meshroomHub"
+requirements = "StructureFromMotion output with tag16h5 landmarks and the matching FeatureExtraction folder."
